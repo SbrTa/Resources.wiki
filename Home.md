@@ -1,13 +1,1 @@
 Welcome to the Resources wiki!
-HHHHH
-
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed imperdiet sit amet enim non suscipit. Aliquam erat volutpat. Integer in vulputate diam. Donec purus urna, facilisis ac pharetra ut, suscipit in nunc. Aliquam erat volutpat. Donec egestas sed metus id fermentum. Suspendisse pharetra metus vitae fermentum vulputate. Pellentesque a mi dolor. Aliquam erat volutpat.
-
-Ut bibendum odio magna, quis ullamcorper libero viverra vel. Sed fringilla lectus eu turpis ultricies, quis vestibulum nibh ullamcorper. Donec faucibus diam eu dolor euismod, sit amet blandit erat viverra. Ut a risus gravida eros bibendum sagittis. Fusce id ex non dui ultrices tincidunt nec non quam. Vestibulum venenatis commodo velit vitae ullamcorper. Nulla et tempor mi. Sed tristique, ante vitae euismod vulputate, nisl turpis rhoncus libero, at posuere massa turpis at sapien. Phasellus vitae arcu suscipit, efficitur mauris et, eleifend mauris. In gravida porta auctor.
-
-Duis bibendum a diam quis sollicitudin. Sed ac tristique libero, sit amet mollis ex. Fusce bibendum ultricies turpis at fringilla. Sed ultrices est vel orci venenatis sollicitudin. Proin ex eros, eleifend quis sagittis eget, faucibus sit amet nibh. Fusce semper sollicitudin nisl, in finibus purus laoreet quis. Sed sodales nulla mattis, posuere lacus ullamcorper, faucibus neque. Fusce a ipsum ex. Donec laoreet dapibus dictum. Nulla varius mauris auctor, dictum leo a, gravida tortor. Donec vel nunc vel leo porta suscipit. Morbi ornare tellus ac nisl ullamcorper, ac sodales leo interdum. Donec lacus dui, posuere at purus et, scelerisque semper metus.
-
-In et nisi ac felis aliquam sodales vehicula eget velit. Etiam blandit ultrices mi. In convallis augue eget metus egestas hendrerit. Nulla nec dignissim lectus, congue tincidunt ipsum. Cras sapien orci, egestas at libero eu, faucibus eleifend quam. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Morbi accumsan tempor convallis. Donec non ante vitae tellus egestas tempus.
-
-Integer in sapien ut eros posuere lacinia sit amet vitae magna. Maecenas ex felis, dictum vitae dolor et, hendrerit scelerisque ligula. Duis varius maximus laoreet. Etiam pretium felis a felis aliquet, ac ornare dui tincidunt. In quis turpis ligula. Nam auctor nunc et erat tempor interdum. Nunc porttitor varius commodo. Ut vitae vulputate risus.
